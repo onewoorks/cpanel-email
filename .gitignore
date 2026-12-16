@@ -1,0 +1,12 @@
+# Secrets: cPanel API token lives here — never commit
+app/config.php
+
+# Local data (SQLite with HR password hashes, lock files, demo mail store)
+storage/*.sqlite
+storage/*.sqlite-*
+storage/fake_mail.json
+storage/locks/
+
+# OS / editor noise
+.DS_Store
+.playwright-mcp/
